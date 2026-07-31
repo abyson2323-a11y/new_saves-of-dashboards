@@ -65,7 +65,7 @@ The primary objective of this project is to demonstrate data cleaning, data mode
 
 **Abyson Ninan**
 
-Bachelor of Commerce (Computer Applications) Student
+Bachelor of Commerce (Computer Applications) 
 
 **Aspiring Data Analyst | Power BI | Excel | SQL | Python**
 
